@@ -1,0 +1,21 @@
+{
+  "_comment": "Code map config. Copy to your project root as codemap.config.json. Keys that start with _ are comments. See README.md, section Config.",
+  "title": "My Project Code Map",
+  "src": "src",
+  "out": "codemap_out/codemap.html",
+  "skip_dirs": ["build", "out", "bin", "external", "third_party", "vendor", "tests", ".git", "codemap_out"],
+  "skip_files": [],
+  "folders": {
+    "":       {"title": "src",    "role": "root",   "desc": "The start of the program."},
+    "core":   {"title": "core",   "role": "core",   "desc": "Basic services that every other part uses."},
+    "render": {"title": "render", "role": "render", "desc": "Draws the picture on the screen."},
+    "ui":     {"title": "ui",     "role": "ui",     "desc": "The windows, buttons and menus."}
+  },
+  "roles": {"core": "#ffcc00", "render": "#ff9500", "ui": "#22ad37"},
+  "light_roles": ["core", "render"],
+  "agent_tag": "agent",
+  "agents": {
+    "claude": {"logo": "claude", "name": "Claude", "model": "Tag agent:claude", "col": "#D97757"},
+    "agy":    {"logo": "agy",    "name": "Antigravity", "model": "Tag agent:agy", "col": "#4a90e2"}
+  }
+}

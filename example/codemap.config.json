@@ -1,0 +1,17 @@
+{
+  "_comment": "Config of the code map for this example project. See README.md, section Config.",
+  "title": "Example Code Map",
+  "src": "src",
+  "out": "codemap_out/codemap.html",
+  "agent_tag": "agent",
+  "folders": {
+    "":     {"title": "src",  "role": "root", "desc": "The source folder of the example."},
+    "core": {"title": "core", "role": "core", "desc": "Services that every other part uses."},
+    "app":  {"title": "app",  "role": "app",  "desc": "The program itself."}
+  },
+  "roles": {"core": "#ffcc00", "app": "#22ad37"},
+  "light_roles": ["core"],
+  "agents": {
+    "claude": {"logo": "claude", "name": "Claude", "model": "Tag agent:claude", "col": "#D97757"}
+  }
+}
