@@ -4,6 +4,8 @@ A code map is one HTML page that shows a C or C++ project as a node graph, in th
 It shows one node for each file and one frame for each folder. Wires show which file uses which.
 Each file carries a one-line summary in plain English, so a reader who does not read C++ can follow the code.
 
+![The code map of the example project at the Details level](docs/screenshot.png)
+
 - One Python 3 install is the only requirement. No pip packages, no compiler, no web access.
 - The output is one self-contained `.html` file. Open it in any browser, or send it to a person.
 - It runs on Windows, Linux and macOS.
